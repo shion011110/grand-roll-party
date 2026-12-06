@@ -2248,7 +2248,7 @@ var import_howler = __toESM(require_howler());
 var AudioManager = class {
   bgm = null;
   sfx = {};
-  muted = false;
+  muted = true;
   unlocked = false;
   bgmStarted = false;
   init() {
