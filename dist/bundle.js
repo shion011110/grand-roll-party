@@ -4297,7 +4297,7 @@ var SugorokuUI = class {
       <div class="title-overlay">
         <div class="title-crest">
           <div class="title-kicker">3D \u30C6\u30FC\u30D6\u30EB\u30C8\u30C3\u30D7\u53CC\u516D</div>
-          <h1 class="title-heading">\u30B0\u30E9\u30F3\u30C9\u30ED\u30FC\u30EB\u30FB\u30D1\u30FC\u30C6\u30A3\u30FC\uFF01</h1>
+          <h1 class="title-heading">\u30C0\u30A4\u30B9\u3054\u308D\u304F\u3093</h1>
           <p class="title-sub">
             \u7ACB\u4F53\u30DC\u30FC\u30C9\u306E\u4E0A\u3092\u30B3\u30DE\u304C\u8DF3\u306D\u308B\uFF012\u301C100\u4EBA\u5BFE\u6226\uFF0610\u301C100\u30DE\u30B9\u3092\u81EA\u7531\u306B\u30AB\u30B9\u30BF\u30DE\u30A4\u30BA\u3067\u304D\u308B\u307F\u3093\u306A\u7684\u53CC\u516D\u30B2\u30FC\u30E0
           </p>
